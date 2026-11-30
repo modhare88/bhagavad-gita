@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chapter 4: Jñāna Karma Saṃnyāsa Yoga — Bhagavad Gītā</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}
+/*IDX-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Bhagavad Gītā Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीकृष्णार्पणमस्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Gītā</span><span class="bl-mr lang-mr">गीता</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Chapter 4</span><span class="bl-mr lang-mr">अध्याय 4</span></span>
+</div>
+<h1><span class="bl-en lang-en">Chapter 4: Jñāna Karma Saṃnyāsa Yoga</span><span class="bl-mr lang-mr">अध्याय 4: ज्ञानकर्मसंन्यासयोग</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">ज्ञानकर्मसंन्यासयोगः</div>
+<p class="meta"><span class="bl-en lang-en">The Yoga of Knowledge and Renunciation of Action &middot; 42 verses</span><span class="bl-mr lang-mr">ज्ञानकर्मसंन्यासयोग &middot; 42 श्लोक</span></p>
+<div class="lang-en"><p>The fourth chapter grounds karma-yoga in divine authority: Kṛṣṇa reveals that he taught this imperishable yoga first to Vivasvān, and that whenever dharma declines he takes birth age after age to protect the good and restore righteousness. He then unfolds the many forms of yajña — from ritual offering to sense-restraint, breath-control, and meditation — and crowns the teaching with the doctrine that knowledge (jñāna) is the supreme purifier, the fire that reduces all karma to ashes.</p></div><div class="lang-mr deva"><p>चौथा अध्याय कर्मयोगाला दैवी अधिकारात बसवतो: कृष्ण सांगतो की हा अविनाशी योग त्याने आधी विवस्वानाला शिकवला, आणि धर्माची ग्लानी आल्यावर तो सज्जनांच्या रक्षणासाठी आणि धर्माच्या पुनःस्थापनेसाठी युगानुयुगे जन्म घेतो. मग तो यज्ञाची अनेक रूपे उलगडतो — विधिवत अर्पणापासून इंद्रियसंयम, प्राणायाम आणि ध्यानापर्यंत — आणि शिकवणीचा मुकुट म्हणून ज्ञान (ज्ञान) हेच परम शुद्धिकारक आहे, सर्व कर्म राख करणारा अग्नी आहे, हे सांगतो.</p></div>
+
+<div class="lang-en"><ul class="themes"><li>The avatāra doctrine — yadā yadā hi dharmasya (verses 7–8)</li><li>Many forms of yajña: action offered as sacrifice (verses 24–32)</li><li>Jñāna as the supreme purifier that burns all karma (verses 33–39)</li></ul></div><div class="lang-mr deva"><ul class="themes"><li>अवतार सिद्धान्त — यदा यदा हि धर्मस्य (श्लोक ७–८)</li><li>यज्ञाची अनेक रूपे: कर्म म्हणजे अर्पण केलेला यज्ञ (श्लोक २४–३२)</li><li>ज्ञान हे सर्व कर्म जाळणारे परम शुद्धिकारक (श्लोक ३३–३९)</li></ul></div>
+<form class="goto" data-pat="verse-{k}.html" data-max="42"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">verse</span><span class="bl-mr lang-mr">श्लोक</span> <input name="k" type="number" min="1" max="42" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">4.1</span>
+  <span><span class="deva verse-first">इमं विवस्वते योगं प्रोक्तवानहमव्ययम्।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">4.2</span>
+  <span><span class="deva verse-first">एवं परम्पराप्राप्तमिमं राजर्षयो विदुः।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">4.3</span>
+  <span><span class="deva verse-first">स एवायं मया तेऽद्य योगः प्रोक्तः पुरातनः।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">4.4</span>
+  <span><span class="deva verse-first">अपरं भवतो जन्म परं जन्म विवस्वतः।</span> <span class="meta">· <span class="deva">अर्जुनः</span></span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">4.5</span>
+  <span><span class="deva verse-first">बहूनि मे व्यतीतानि जन्मानि तव चार्जुन।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">4.6</span>
+  <span><span class="deva verse-first">अजोऽपि सन्नव्ययात्मा भूतानामीश्वरोऽपि सन्।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">4.7</span>
+  <span><span class="deva verse-first">यदा यदा हि धर्मस्य ग्लानिर्भवति भारत।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">4.8</span>
+  <span><span class="deva verse-first">परित्राणाय साधूनां विनाशाय च दुष्कृताम्।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">4.9</span>
+  <span><span class="deva verse-first">जन्म कर्म च मे दिव्यमेवं यो वेत्ति तत्त्वतः।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">4.10</span>
+  <span><span class="deva verse-first">वीतरागभयक्रोधा मन्मया मामुपाश्रिताः।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">4.11</span>
+  <span><span class="deva verse-first">ये यथा मां प्रपद्यन्ते तांस्तथैव भजाम्यहम्।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">4.12</span>
+  <span><span class="deva verse-first">काङ्क्षन्तः कर्मणां सिद्धिं यजन्त इह देवताः।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">4.13</span>
+  <span><span class="deva verse-first">चातुर्वर्ण्यं मया सृष्टं गुणकर्मविभागशः।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">4.14</span>
+  <span><span class="deva verse-first">न मां कर्माणि लिम्पन्ति न मे कर्मफले स्पृहा।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">4.15</span>
+  <span><span class="deva verse-first">एवं ज्ञात्वा कृतं कर्म पूर्वैरपि मुमुक्षुभिः।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">4.16</span>
+  <span><span class="deva verse-first">किं कर्म किमकर्मेति कवयोऽप्यत्र मोहिताः।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">4.17</span>
+  <span><span class="deva verse-first">कर्मणो ह्यपि बोद्धव्यं बोद्धव्यं च विकर्मणः।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">4.18</span>
+  <span><span class="deva verse-first">कर्मण्यकर्म यः पश्येदकर्मणि च कर्म यः।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">4.19</span>
+  <span><span class="deva verse-first">यस्य सर्वे समारम्भाः कामसङ्कल्पवर्जिताः।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">4.20</span>
+  <span><span class="deva verse-first">त्यक्त्वा कर्मफलासङ्गं नित्यतृप्तो निराश्रयः।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">4.21</span>
+  <span><span class="deva verse-first">निराशीर्यतचित्तात्मा त्यक्तसर्वपरिग्रहः।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">4.22</span>
+  <span><span class="deva verse-first">यदृच्छालाभसन्तुष्टो द्वन्द्वातीतो विमत्सरः।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">4.23</span>
+  <span><span class="deva verse-first">गतसङ्गस्य मुक्तस्य ज्ञानावस्थितचेतसः।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">4.24</span>
+  <span><span class="deva verse-first">ब्रह्मार्पणं ब्रह्म हविर्ब्रह्माग्नौ ब्रह्मणा हुतम्।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">4.25</span>
+  <span><span class="deva verse-first">दैवमेवापरे यज्ञं योगिनः पर्युपासते।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">4.26</span>
+  <span><span class="deva verse-first">श्रोत्रादीनीन्द्रियाण्यन्ये संयमाग्निषु जुह्वति।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">4.27</span>
+  <span><span class="deva verse-first">सर्वाणीन्द्रियकर्माणि प्राणकर्माणि चापरे।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">4.28</span>
+  <span><span class="deva verse-first">द्रव्ययज्ञास्तपोयज्ञा योगयज्ञास्तथापरे।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">4.29</span>
+  <span><span class="deva verse-first">अपाने जुह्वति प्राणं प्राणेऽपानं तथापरे।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">4.30</span>
+  <span><span class="deva verse-first">अपरे नियताहाराः प्राणान् प्राणेषु जुह्वति।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">4.31</span>
+  <span><span class="deva verse-first">यज्ञशिष्टामृतभुजो यान्ति ब्रह्म सनातनम्।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">4.32</span>
+  <span><span class="deva verse-first">एवं बहुविधा यज्ञा वितता ब्रह्मणो मुखे।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">4.33</span>
+  <span><span class="deva verse-first">श्रेयान् द्रव्यमयाद् यज्ञाज्ज्ञानयज्ञः परन्तप।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">4.34</span>
+  <span><span class="deva verse-first">तद् विद्धि प्रणिपातेन परिप्रश्नेन सेवया।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">4.35</span>
+  <span><span class="deva verse-first">यज्ज्ञात्वा न पुनर्मोहमेवं यास्यसि पाण्डव।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">4.36</span>
+  <span><span class="deva verse-first">अपि चेदसि पापेभ्यः सर्वेभ्यः पापकृत्तमः।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num">4.37</span>
+  <span><span class="deva verse-first">यथैधांसि समिद्धोऽग्निर्भस्मसात् कुरुतेऽर्जुन।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num">4.38</span>
+  <span><span class="deva verse-first">न हि ज्ञानेन सदृशं पवित्रमिह विद्यते।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num">4.39</span>
+  <span><span class="deva verse-first">श्रद्धावांल्लभते ज्ञानं तत्परः संयतेन्द्रियः।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num">4.40</span>
+  <span><span class="deva verse-first">अज्ञश्चाश्रद्दधानश्च संशयात्मा विनश्यति।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num">4.41</span>
+  <span><span class="deva verse-first">योगसंन्यस्तकर्माणं ज्ञानसञ्छिन्नसंशयम्।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num">4.42</span>
+  <span><span class="deva verse-first">तस्मादज्ञानसम्भूतं हृत्स्थं ज्ञानासिनात्मनः।</span> <span class="meta">· <span class="deva">श्रीभगवान्</span></span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-03/index.html"><div class="lbl">&larr; Previous chapter</div><div>Karma Yoga</div></a><a class="next" href="../adhyaya-05/index.html"><div class="lbl">Next chapter &rarr;</div><div>Karma Saṃnyāsa Yoga</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीकृष्णार्पणमस्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Bhagavad Gītā Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">भगवद्गीता अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'gita-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10);
+if(!k||k<1||k>m){f.k.setCustomValidity('1–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>

@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Gītā 1.25 — Arjuna Viṣāda Yoga: “भीष्मद्रोणप्रमुखतः सर्वेषां च महीक्षिताम्।” — English and Marathi translation, word-by-word analysis and commentary. Bhagavad Gītā Study.">
+<title>Gītā 1.25 — Arjuna Viṣāda Yoga</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Bhagavad Gītā Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीकृष्णार्पणमस्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html">Gītā</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Arjuna Viṣāda Yoga</a><span>&rsaquo;</span>
+  <span class="here">Verse 1.25</span>
+</div>
+<h1>Verse 1.25</h1>
+<p class="meta">Arjuna Viṣāda Yoga &middot; अर्जुनविषादयोगः</p>
+<div class="speaker"><span class="deva">सञ्जयः</span> &middot; Sañjaya</div>
+<div class="verse-block">
+  <div class="deva verse-deva">भीष्मद्रोणप्रमुखतः सर्वेषां च महीक्षिताम्।<br>उवाच पार्थ पश्यैतान् समवेतान् कुरूनिति॥२५॥</div>
+  <div class="verse-iast">bhīṣmadroṇapramukhataḥ sarveṣāṁ ca mahīkṣitām.<br>uvāca pārtha paśyaitān samavetān kurūn iti..25..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">भीष्मद्रोणप्रमुखतः सर्वेषाम् च महीक्षिताम्।<br>उवाच पार्थ पश्य एतान् समवेतान् कुरून् इति॥</div><div class="vig-iast">bhīṣmadroṇapramukhataḥ sarveṣām ca mahīkṣitām.<br>uvāca pārtha paśya etān samavetān kurūn iti..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">(सः) भीष्मद्रोणप्रमुखतः सर्वेषाम् महीक्षिताम् च उवाच । पार्थ । समवेतान् एतान् कुरून् पश्य इति ॥</div><div class="vig-iast">(saḥ) bhīṣmadroṇapramukhataḥ sarveṣām mahīkṣitām ca uvāca | pārtha | samavetān etān kurūn paśya iti ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>In front of Bhīṣma, Droṇa, and all the kings, He said: &#x27;Behold, O Pārtha, these Kurus gathered together.&#x27;</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>भीष्म, द्रोण आणि सर्व राजांसमोर ते म्हणाले: &#x27;हे पार्था, जमलेल्या या कुरूंना पाहा.&#x27;</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रमुखतः</span>
+    <span class="word-iast">pramukhataḥ</span>
+  </div>
+  <div><span class="word-grammar">indeclinable (प्रमुख + तस्)</span></div>
+  
+  <p class="word-meaning lang-en">in front of, before, at the head</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समोर</p>
+  <div class="word-usage">
+    <div class="deva">प्रमुखतः सेनापतिः अतिष्ठत्।</div>
+    <div class="usage-iast">pramukhataḥ senāpatiḥ atiṣṭhat.</div>
+    <div class="usage-meaning lang-en">The general stood at the head.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सेनापती आघाडीवर उभा होता.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भीष्मद्रोणप्रमुखतः</span>
+    <span class="word-iast">bhīṣmadroṇapramukhataḥ</span>
+  </div>
+  <div><span class="word-grammar">indeclinable (compound: भीष्म-द्रोण-प्रमुखतः)</span></div>
+  
+  <p class="word-meaning lang-en">in front of Bhīṣma, Droṇa and the rest</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भीष्म, द्रोण इत्यादींच्यासमोर</p>
+  <div class="word-usage">
+    <div class="deva">सैनिकाः भीष्मद्रोणप्रमुखतः अतिष्ठन्।</div>
+    <div class="usage-iast">sainikāḥ bhīṣmadroṇapramukhataḥ atiṣṭhan.</div>
+    <div class="usage-meaning lang-en">The soldiers stood in front of Bhishma, Drona and the rest.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सैनिक भीष्म, द्रोण इत्यादींच्यासमोर उभे होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्व</span>
+    <span class="word-iast">sarva</span>
+  </div>
+  <div><span class="word-grammar">adjective/pronoun, masculine/neuter genitive plural</span></div>
+  <div class="word-form">In this verse: सर्वेषाम्</div>
+  <p class="word-meaning lang-en">of all</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्वांच्या</p>
+  <div class="word-usage">
+    <div class="deva">सर्वेषां हितं चिन्तय।</div>
+    <div class="usage-iast">sarveṣāṁ hitaṁ cintaya.</div>
+    <div class="usage-meaning lang-en">Think of the welfare of all.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्वांच्या हिताचा विचार कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">and</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि</p>
+  <div class="word-usage">
+    <div class="deva">विद्या विनयः च शोभेते।</div>
+    <div class="usage-iast">vidyā vinayaḥ ca śobhete.</div>
+    <div class="usage-meaning lang-en">Learning and humility shine.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विद्या आणि विनय शोभतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">महीक्षिताम्</span>
+    <span class="word-iast">mahīkṣitām</span>
+  </div>
+  <div><span class="word-grammar">compound noun, masculine, genitive plural (मही-√क्षि, &#x27;earth-rulers&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">of the kings, rulers of the earth</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राजांचे</p>
+  <div class="word-usage">
+    <div class="deva">महीक्षितां सभा बभूव।</div>
+    <div class="usage-iast">mahīkṣitāṁ sabhā babhūva.</div>
+    <div class="usage-meaning lang-en">There was an assembly of kings.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राजांची सभा भरली.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उवाच</span>
+    <span class="word-iast">uvāca</span>
+  </div>
+  <div><span class="word-grammar">verb, root √वच्, perfect 3rd person singular</span></div>
+  
+  <p class="word-meaning lang-en">he said</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो म्हणाला</p>
+  <div class="word-usage">
+    <div class="deva">इत्युवाच भगवान्।</div>
+    <div class="usage-iast">ity uvāca bhagavān.</div>
+    <div class="usage-meaning lang-en">Thus said the Lord.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे भगवान म्हणाले.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पार्थ</span>
+    <span class="word-iast">pārtha</span>
+  </div>
+  <div><span class="word-grammar">पतronymic (पृथा + अण्), masculine, vocative singular</span></div>
+  
+  <p class="word-meaning lang-en">O son of Pṛthā (Kuntī) — Arjuna</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे पार्था (कुंतीपुत्रा — अर्जुना)</p>
+  <div class="word-usage">
+    <div class="deva">शृणु पार्थ मम वचः।</div>
+    <div class="usage-iast">śṛṇu pārtha mama vacaḥ.</div>
+    <div class="usage-meaning lang-en">Hear my words, O Pārtha.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे पार्था, माझे बोलणे ऐक.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पश्य</span>
+    <span class="word-iast">paśya</span>
+  </div>
+  <div><span class="word-grammar">verb, root √दृश्, imperative 2nd person singular</span></div>
+  
+  <p class="word-meaning lang-en">behold, see</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाहा</p>
+  <div class="word-usage">
+    <div class="deva">पश्य एतत् चित्रम्।</div>
+    <div class="usage-iast">paśya etat citram.</div>
+    <div class="usage-meaning lang-en">Behold this picture.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे चित्र पाहा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एतत्</span>
+    <span class="word-iast">etat</span>
+  </div>
+  <div><span class="word-grammar">demonstrative pronoun, masculine accusative plural</span></div>
+  <div class="word-form">In this verse: एतान्</div>
+  <p class="word-meaning lang-en">these</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यांना</p>
+  <div class="word-usage">
+    <div class="deva">एतान् श्लोकान् स्मर।</div>
+    <div class="usage-iast">etān ślokān smara.</div>
+    <div class="usage-meaning lang-en">Remember these verses.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे श्लोक लक्षात ठेव.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">समवेतान्</span>
+    <span class="word-iast">samavetān</span>
+  </div>
+  <div><span class="word-grammar">past passive participle, masculine, accusative plural</span></div>
+  
+  <p class="word-meaning lang-en">gathered, assembled</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जमलेले</p>
+  <div class="word-usage">
+    <div class="deva">समवेतान् बन्धून् अपश्यत्।</div>
+    <div class="usage-iast">samavetān bandhūn apaśyat.</div>
+    <div class="usage-meaning lang-en">He saw the assembled kinsmen.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याने जमलेले नातेवाईक पाहिले.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कुरून्</span>
+    <span class="word-iast">kurūn</span>
+  </div>
+  <div><span class="word-grammar">proper noun, masculine, accusative plural</span></div>
+  
+  <p class="word-meaning lang-en">the Kurus</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कुरुंना</p>
+  <div class="word-usage">
+    <div class="deva">कुरून् पश्य इति अवदत्।</div>
+    <div class="usage-iast">kurūn paśya iti avadat.</div>
+    <div class="usage-meaning lang-en">&#x27;Behold the Kurus,&#x27; he said.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;कुरुंना पाहा,&#x27; तो म्हणाला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इति</span>
+    <span class="word-iast">iti</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">thus (marks quotation or conclusion)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे (उद्धरण)</p>
+  <div class="word-usage">
+    <div class="deva">रामः आगच्छति इति श्रुतम्।</div>
+    <div class="usage-iast">rāmaḥ āgacchati iti śrutam.</div>
+    <div class="usage-meaning lang-en">It was heard that Rama is coming.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम येतो आहे असे ऐकले.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Kṛṣṇa&#x27;s first words in the Gītā: &#x27;Behold.&#x27; Not a command to fight, not consolation — an invitation to see. And He deliberately halts before Bhīṣma and Droṇa first: the two figures Arjuna loves most. The divine teacher does not shield the student from the painful sight; He positions him exactly where it hurts most. Grace sometimes works by arranging the confrontation we would avoid — &#x27;look,&#x27; He says, knowing the look will break the old Arjuna so the new one can be built.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गीतेतील कृष्णाचे पहिले शब्द: &#x27;पाहा.&#x27; लढण्याची आज्ञा नाही, दिलासा नाही — पाहण्याचे निमंत्रण. आणि ते हेतुपुरस्सर प्रथम भीष्म आणि द्रोणांसमोर थांबतात: अर्जुन ज्यांच्यावर सर्वांत जास्त प्रेम करतो त्या दोन व्यक्ती. दैवी गुरु विद्यार्थ्याला वेदनादायी दर्शनापासून वाचवत नाहीत; ते त्याला नेमके तिथे ठेवतात जिथे सर्वांत जास्त दुखते. कृपा कधीकधी आपण टाळू इच्छितो त्या सामनाची व्यवस्था करून कार्य करते — &#x27;पाहा,&#x27; ते म्हणतात, हे जाणून की ते पाहणे जुन्या अर्जुनाला मोडेल जेणेकरून नवा घडवता येईल.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Madhvācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Madhva notes the deliberateness: the Lord halts before Bhīṣma and Droṇa — the very persons whose sight will move Arjuna — because the teaching must arise from real anguish, not abstract doubt. Kṛṣṇa, knowing all, arranges the crisis that will make Arjuna fit to receive the Gītā.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मध्वाचार्य हेतुपुरस्सरता नोंदवतात: भगवंत भीष्म आणि द्रोणांसमोर थांबतात — ज्यांच्या दर्शनाने अर्जुन हलेल त्या व्यक्तींसमोर — कारण शिकवण खऱ्या वेदनेतून उद्भवली पाहिजे, अमूर्त शंकेपणातून नव्हे. सर्वज्ञ कृष्ण त्या संकटाची व्यवस्था करतात जे अर्जुनाला गीता स्वीकारण्यास पात्र बनवेल.</p></div></div><div class="commentary"><div class="src">Swāmī Chinmayānanda</div><div class="lang-en"><div class="trans-label">English</div><p>Chinmayānanda calls &#x27;paśya&#x27; the first sādhanā: learn to see things as they are. Arjuna had seen these men a thousand times — as enemies, as obstacles. Now, placed where he must see them as grandfathers and teachers, his old seeing collapses. Spiritual growth always begins when we are made to see the familiar with new eyes.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चिन्मयानंद &#x27;पश्य&#x27;ला पहिली साधना म्हणतात: गोष्टी जशा आहेत तशा पाहायला शिका. अर्जुनाने या माणसांना हजार वेळा पाहिले होते — शत्रू म्हणून, अडथळे म्हणून. आता, जिथे त्यांना पितामह आणि आचार्य म्हणून पाहावेच लागेल तिथे ठेवल्यावर त्याचे जुने पाहणे कोसळते. आध्यात्मिक वाढ नेहमी तेव्हा सुरू होते जेव्हा आपल्याला परिचित नव्या डोळ्यांनी पाहायला लावले जाते.</p></div></div><div class="commentary"><div class="src">A.C. Bhaktivedanta Swāmī Prabhupāda</div><div class="lang-en"><div class="trans-label">English</div><p>Prabhupāda observes that Kṛṣṇa says &#x27;behold the Kurus&#x27; — not &#x27;behold your enemies.&#x27; The Lord already hints at the truth Arjuna must learn: these are one family, and the division into &#x27;ours&#x27; and &#x27;theirs&#x27; is the illusion. The Gītā&#x27;s first word is thus already its last teaching in seed.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>प्रभुपाद निरीक्षण करतात की कृष्ण &#x27;कुरुंना पाहा&#x27; म्हणतात — &#x27;तुमच्या शत्रूंना पाहा&#x27; नव्हे. भगवंत आधीच त्या सत्याचा इशारा देतात जे अर्जुनाने शिकले पाहिजे: हे एकच कुटुंब आहे, आणि &#x27;आमचे&#x27; व &#x27;त्यांचे&#x27; अशी विभागणी हाच भ्रम आहे. गीतेचा पहिला शब्द अशा प्रकारे आधीच तिची शेवटची शिकवण बीजरूपात आहे.</p></div></div>
+
+<div class="pagenav"><a href="verse-24.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 1.24</div></a><a class="next" href="verse-26.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 1.26</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीकृष्णार्पणमस्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Bhagavad Gītā Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">भगवद्गीता अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'gita-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

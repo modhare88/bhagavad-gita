@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Gītā 1.2 — Arjuna Viṣāda Yoga: “दृष्ट्वा तु पाण्डवानीकं व्यूढं दुर्योधनस्तदा।” — English and Marathi translation, word-by-word analysis and commentary. Bhagavad Gītā Study.">
+<title>Gītā 1.2 — Arjuna Viṣāda Yoga</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Bhagavad Gītā Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीकृष्णार्पणमस्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html">Gītā</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Arjuna Viṣāda Yoga</a><span>&rsaquo;</span>
+  <span class="here">Verse 1.2</span>
+</div>
+<h1>Verse 1.2</h1>
+<p class="meta">Arjuna Viṣāda Yoga &middot; अर्जुनविषादयोगः</p>
+<div class="speaker"><span class="deva">सञ्जयः</span> &middot; Sañjaya</div>
+<div class="verse-block">
+  <div class="deva verse-deva">दृष्ट्वा तु पाण्डवानीकं व्यूढं दुर्योधनस्तदा।<br>आचार्यमुपसङ्गम्य राजा वचनमब्रवीत्॥२॥</div>
+  <div class="verse-iast">dṛṣṭvā tu pāṇḍavānīkaṁ vyūḍhaṁ duryodhanas tadā.<br>ācāryam upasaṅgamya rājā vacanam abravīt..2..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">दृष्ट्वा तु पाण्डवानीकम् व्यूढम् दुर्योधनः तदा।<br>आचार्यम् उपसङ्गम्य राजा वचनम् अब्रवीत्॥</div><div class="vig-iast">dṛṣṭvā tu pāṇḍavānīkam vyūḍham duryodhanaḥ tadā.<br>ācāryam upasaṅgamya rājā vacanam abravīt..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">तदा तु राजा दुर्योधनः व्यूढम् पाण्डवानीकम् दृष्ट्वा आचार्यम् उपसङ्गम्य वचनम् अब्रवीत् ॥</div><div class="vig-iast">tadā tu rājā duryodhanaḥ vyūḍham pāṇḍavānīkam dṛṣṭvā ācāryam upasaṅgamya vacanam abravīt ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>But then, seeing the Pāṇḍava army drawn up in battle array, King Duryodhana approached his teacher (Droṇa) and spoke these words.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पण तेव्हा, पांडवांचे सैन्य युद्धरचनेत उभे असलेले पाहून, राजा दुर्योधन आपल्या आचार्यांकडे (द्रोणांकडे) गेला आणि हे शब्द बोलला.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दृष्ट्वा</span>
+    <span class="word-iast">dṛṣṭvā</span>
+  </div>
+  <div><span class="word-grammar">absolutive (gerund), from √दृश् (to see)</span></div>
+  
+  <p class="word-meaning lang-en">having seen</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाहून</p>
+  <div class="word-usage">
+    <div class="deva">सूर्यं दृष्ट्वा कमलं विकसति।</div>
+    <div class="usage-iast">sūryaṁ dṛṣṭvā kamalaṁ vikasati.</div>
+    <div class="usage-meaning lang-en">Having seen the sun, the lotus blooms.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सूर्य पाहून कमळ उमलते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तु</span>
+    <span class="word-iast">tu</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle (contrast)</span></div>
+  
+  <p class="word-meaning lang-en">but, however</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पण, तर</p>
+  <div class="word-usage">
+    <div class="deva">सः गच्छति, अहं तु तिष्ठामि।</div>
+    <div class="usage-iast">saḥ gacchati, ahaṁ tu tiṣṭhāmi.</div>
+    <div class="usage-meaning lang-en">He goes, but I stay.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो जातो, पण मी थांबतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पाण्डवानीकम्</span>
+    <span class="word-iast">pāṇḍavānīkam</span>
+  </div>
+  <div><span class="word-grammar">compound noun, neuter, accusative singular (पाण्डव-अनीक)</span></div>
+  
+  <p class="word-meaning lang-en">the Pāṇḍava army</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पांडवांचे सैन्य</p>
+  <div class="word-usage">
+    <div class="deva">पाण्डवानीकं महत् आसीत्।</div>
+    <div class="usage-iast">pāṇḍavānīkaṁ mahat āsīt.</div>
+    <div class="usage-meaning lang-en">The Pāṇḍava army was great.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पांडवांचे सैन्य मोठे होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">व्यूढम्</span>
+    <span class="word-iast">vyūḍham</span>
+  </div>
+  <div><span class="word-grammar">past passive participle, neuter, accusative singular (वि + √ऊह्)</span></div>
+  
+  <p class="word-meaning lang-en">drawn up, arrayed in formation</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>युद्धरचनेत उभे केलेले</p>
+  <div class="word-usage">
+    <div class="deva">सेना व्यूढा रणाङ्गणे अतिष्ठत्।</div>
+    <div class="usage-iast">senā vyūḍhā raṇāṅgaṇe atiṣṭhat.</div>
+    <div class="usage-meaning lang-en">The army stood drawn up on the battlefield.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सैन्य रणभूमीवर रचनेत उभे होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दुर्योधनः</span>
+    <span class="word-iast">duryodhanaḥ</span>
+  </div>
+  <div><span class="word-grammar">proper noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">Duryodhana, eldest Kaurava prince</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुर्योधन, ज्येष्ठ कौरव राजपुत्र</p>
+  <div class="word-usage">
+    <div class="deva">दुर्योधनः कुरुराजः आसीत्।</div>
+    <div class="usage-iast">duryodhanaḥ kururājaḥ āsīt.</div>
+    <div class="usage-meaning lang-en">Duryodhana was the Kuru king.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुर्योधन कुरुराजा होता.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तदा</span>
+    <span class="word-iast">tadā</span>
+  </div>
+  <div><span class="word-grammar">indeclinable adverb</span></div>
+  
+  <p class="word-meaning lang-en">then, at that time</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तेव्हा</p>
+  <div class="word-usage">
+    <div class="deva">तदा वृष्टिः अभवत्।</div>
+    <div class="usage-iast">tadā vṛṣṭiḥ abhavat.</div>
+    <div class="usage-meaning lang-en">Then there was rain.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तेव्हा पाऊस पडला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आचार्यम्</span>
+    <span class="word-iast">ācāryam</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">the teacher (Droṇācārya)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आचार्य (द्रोणाचार्य)</p>
+  <div class="word-usage">
+    <div class="deva">आचार्यं नमस्करोति शिष्यः।</div>
+    <div class="usage-iast">ācāryaṁ namaskaroti śiṣyaḥ.</div>
+    <div class="usage-meaning lang-en">The pupil salutes the teacher.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिष्य आचार्यांना नमस्कार करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उपसङ्गम्य</span>
+    <span class="word-iast">upasaṅgamya</span>
+  </div>
+  <div><span class="word-grammar">absolutive, from उप + सम् + √गम् (to go near)</span></div>
+  
+  <p class="word-meaning lang-en">having approached</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जवळ जाऊन</p>
+  <div class="word-usage">
+    <div class="deva">गुरुमुपसङ्गम्य शिष्यः अपृच्छत्।</div>
+    <div class="usage-iast">gurum upasaṅgamya śiṣyaḥ apṛcchat.</div>
+    <div class="usage-meaning lang-en">Having approached the teacher, the pupil asked.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरूंकडे जाऊन शिष्याने विचारले.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">राजन्</span>
+    <span class="word-iast">rājan</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: राजा</div>
+  <p class="word-meaning lang-en">king</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राजा</p>
+  <div class="word-usage">
+    <div class="deva">राजा प्रजाः पालयति।</div>
+    <div class="usage-iast">rājā prajāḥ pālayati.</div>
+    <div class="usage-meaning lang-en">The king protects the subjects.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राजा प्रजांचे रक्षण करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वचनम्</span>
+    <span class="word-iast">vacanam</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, accusative singular (√वच्)</span></div>
+  
+  <p class="word-meaning lang-en">word, speech</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वचन, बोलणे</p>
+  <div class="word-usage">
+    <div class="deva">तस्य वचनं सत्यमासीत्।</div>
+    <div class="usage-iast">tasya vacanaṁ satyam āsīt.</div>
+    <div class="usage-meaning lang-en">His word was true.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याचे वचन सत्य होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अब्रवीत्</span>
+    <span class="word-iast">abravīt</span>
+  </div>
+  <div><span class="word-grammar">verb, root √ब्रू (to speak), imperfect 3rd person singular</span></div>
+  
+  <p class="word-meaning lang-en">he spoke, he said</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो बोलला</p>
+  <div class="word-usage">
+    <div class="deva">राजा मन्त्रिणमब्रवीत्।</div>
+    <div class="usage-iast">rājā mantriṇam abravīt.</div>
+    <div class="usage-meaning lang-en">The king spoke to the minister.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राजा मंत्र्याशी बोलला.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Fear is the first strategist of the ego. Duryodhana sees the enemy&#x27;s strength and immediately seeks his teacher — not for wisdom but for reassurance and alliance. Notice the psychology: the side rooted in adharma feels its own weakness first and tries to manage it through flattery and politics, while the Pāṇḍavas simply stand ready. Anxiety that runs to manipulation rather than to truth is the signature of the Kaurava mind.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>भय हेच अहंकाराचे पहिले रणनीतिकार आहे. दुर्योधन शत्रूचे बळ पाहतो आणि लगेच आचार्यांकडे धावतो — ज्ञानासाठी नव्हे, तर दिलासा आणि युतीसाठी. मानसशास्त्र लक्षात घ्या: अधर्मावर उभी बाजू प्रथम आपलीच दुर्बलता जाणते आणि खुशामत व राजकारणाने ती सांभाळण्याचा प्रयत्न करते, तर पांडव फक्त सज्ज उभे असतात. सत्याकडे न धावता कपटाकडे धावणारी चिंता हीच कौरव मनाची ओळख आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Rāmānujācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja reads Duryodhana&#x27;s move as the instinct of one who lacks inner refuge: seeing the Pāṇḍava host protected by dharma, he rushes to Droṇa not out of devotion to his teacher but to secure him. Those who trust in the Lord need no such maneuvering; those who do not, scheme.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज दुर्योधनाच्या कृतीला आंतरिक आश्रय नसलेल्याची सहजप्रवृत्ती मानतात: धर्माने रक्षित पांडवसैन्य पाहून तो गुरुभक्तीने नव्हे, तर द्रोणांना आपल्या बाजूला बांधण्यासाठी धावतो. ज्यांचा भगवंतावर विश्वास असतो त्यांना अशा डावपेचांची गरज नसते; ज्यांचा नसतो ते कपट करतात.</p></div></div><div class="commentary"><div class="src">Lokmānya Tilak (Gītā Rahasya)</div><div class="lang-en"><div class="trans-label">English</div><p>Tilak treats this verse as pure itihāsa — the narrative machinery of the Mahābhārata. Duryodhana&#x27;s inspection of the enemy ranks and his address to Droṇa is the statesman&#x27;s act before battle; the Gītā&#x27;s philosophy will be built on this entirely human, historical ground, not on abstraction.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>टिळक या श्लोकाला शुद्ध इतिहास मानतात — महाभारताची कथानकरचना. शत्रूच्या रांगांची दुर्योधनाने केलेली पाहणी आणि द्रोणांशी त्याचे बोलणे ही युद्धापूर्वीची राजनीतिज्ञाची कृती आहे; गीतेचे तत्त्वज्ञान या पूर्णपणे मानवी, ऐतिहासिक भूमीवर उभे राहील, अमूर्ततेवर नव्हे.</p></div></div><div class="commentary"><div class="src">Swāmī Chinmayānanda</div><div class="lang-en"><div class="trans-label">English</div><p>Chinmayānanda sees a management lesson: Duryodhana assesses the opposition before acting — correct strategy. His error is not the assessment but the motive: he approaches his teacher to use him, not to learn from him. Right action with a wrong motive still binds.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चिन्मयानंद यात व्यवस्थापनाचा धडा पाहतात: दुर्योधन कृतीपूर्वी विरोधकाचे मूल्यमापन करतो — योग्य रणनीती. त्याची चूक मूल्यमापनात नाही, तर हेतूत आहे: तो आचार्यांकडे शिकण्यासाठी नव्हे, तर त्यांचा वापर करण्यासाठी जातो. चुकीच्या हेतूने केलेले योग्य कर्मही बंधन घालते.</p></div></div>
+
+<div class="pagenav"><a href="verse-1.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 1.1</div></a><a class="next" href="verse-3.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 1.3</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीकृष्णार्पणमस्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Bhagavad Gītā Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">भगवद्गीता अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'gita-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
