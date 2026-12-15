@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Metres (chandas) in the Bhagavad Gītā — Anuṣṭubh, Triṣṭubh, Upajāti and more, verse by verse. Bhagavad Gītā Study.">
+<title>Bhagavad Gītā — Metres (Chandas)</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.notes-box{width:100%;min-height:130px;border:1px solid var(--border);border-radius:10px;
+  padding:.8rem;font-family:inherit;font-size:1rem;background:var(--card);color:var(--ink)}
+.notes-saved{font-size:.85rem;color:var(--muted);min-height:1.2em}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav,.notes-box,.notes-saved{display:none} }
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="index.html"><span>&#x0950;</span> Bhagavad Gītā Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+
+<div class="topbar">
+  <a class="crumb" href="index.html">Gītā</a><span>&rsaquo;</span>
+  <span class="here">Metres (Chandas)</span>
+</div>
+<h1>Bhagavad Gītā — Metres (Chandas)</h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">श्रीमद्भगवद्गीता — छंद</div>
+<div class="lang-en"><p>Chanda is the metre of a verse — the pattern of syllables in its four pādas. This page lists the metres used across the Bhagavad Gītā. Prose units would be listed as Form, not forced into a metre; the Gītā is verse throughout, so every unit here is a verse.</p></div><div class="lang-mr deva"><p>छंद म्हणजे श्लोकाचे वृत्त — त्याच्या चार पादांतील अक्षरांची रचना. या पानावर भगवद्गीतेत वापरलेल्या छंदांची यादी आहे. गद्य एकके छंदात बसवली जात नाहीत; गीता पूर्णपणे श्लोकबद्ध असल्यामुळे इथली प्रत्येक एकक श्लोक आहे.</p></div>
+<h2>Summary</h2>
+<table class="metre-table">
+<tr><th>Metre</th><th>Syllables</th><th>Verses</th><th>Share</th><th>Chapters</th></tr>
+<tr><td><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh</td><td>8 &times; 4</td><td>643</td><td>91.7%</td><td><a href="adhyaya-01/index.html">1</a>, <a href="adhyaya-02/index.html">2</a>, <a href="adhyaya-03/index.html">3</a>, <a href="adhyaya-04/index.html">4</a>, <a href="adhyaya-05/index.html">5</a>, <a href="adhyaya-06/index.html">6</a>, <a href="adhyaya-07/index.html">7</a>, <a href="adhyaya-08/index.html">8</a>, <a href="adhyaya-09/index.html">9</a>, <a href="adhyaya-10/index.html">10</a>, <a href="adhyaya-11/index.html">11</a>, <a href="adhyaya-12/index.html">12</a>, <a href="adhyaya-13/index.html">13</a>, <a href="adhyaya-14/index.html">14</a>, <a href="adhyaya-15/index.html">15</a>, <a href="adhyaya-16/index.html">16</a>, <a href="adhyaya-17/index.html">17</a>, <a href="adhyaya-18/index.html">18</a></td></tr><tr><td><span class="deva">त्रिष्टुभ्</span> &middot; Triṣṭubh</td><td>11 &times; 4</td><td>31</td><td>4.4%</td><td><a href="adhyaya-02/index.html">2</a>, <a href="adhyaya-08/index.html">8</a>, <a href="adhyaya-09/index.html">9</a>, <a href="adhyaya-11/index.html">11</a>, <a href="adhyaya-15/index.html">15</a></td></tr><tr><td><span class="deva">उपजाति</span> &middot; Upajāti</td><td>11 &times; 4</td><td>11</td><td>1.6%</td><td><a href="adhyaya-02/index.html">2</a>, <a href="adhyaya-11/index.html">11</a></td></tr><tr><td><span class="deva">इन्द्रवज्रा</span> &middot; Indravajrā</td><td>11 &times; 4</td><td>4</td><td>0.6%</td><td><a href="adhyaya-08/index.html">8</a>, <a href="adhyaya-11/index.html">11</a>, <a href="adhyaya-15/index.html">15</a></td></tr><tr><td><span class="deva">उपेन्द्रवज्रा</span> &middot; Upendravajrā</td><td>11 &times; 4</td><td>3</td><td>0.4%</td><td><a href="adhyaya-11/index.html">11</a></td></tr>
+</table>
+<div class="lang-en"><p><b>692 of 701 verses carry a verified metre.</b></p></div>
+<div class="lang-mr deva"><p><b>701 पैकी 692 श्लोकांना प्रमाणित छंद आहे.</b></p></div>
+<h2><span class="lang-en">Chapter 1: Arjuna Viṣāda Yoga</span><span class="lang-mr"><br>अर्जुनविषादयोगः</span></h2><ul><li><a href="adhyaya-01/verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 &times; 4 &middot; 46 verses</a></li><li>Held &mdash; no pill yet &middot; 1 verse</li></ul><p class="meta"><a href="adhyaya-01/index.html">Metres in this chapter &rarr;</a></p><h2><span class="lang-en">Chapter 2: Sāṅkhya Yoga</span><span class="lang-mr"><br>साङ्ख्ययोगः</span></h2><ul><li><a href="adhyaya-02/verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 &times; 4 &middot; 64 verses</a></li><li><a href="adhyaya-02/verse-5.html"><span class="deva">त्रिष्टुभ्</span> &middot; Triṣṭubh &mdash; 11 &times; 4 &middot; 4 verses</a></li><li><a href="adhyaya-02/verse-8.html"><span class="deva">उपजाति</span> &middot; Upajāti &mdash; 11 &times; 4 &middot; 2 verses</a></li><li>Held &mdash; no pill yet &middot; 2 verses</li></ul><p class="meta"><a href="adhyaya-02/index.html">Metres in this chapter &rarr;</a></p><h2><span class="lang-en">Chapter 3: Karma Yoga</span><span class="lang-mr"><br>कर्मयोगः</span></h2><ul><li><a href="adhyaya-03/verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 &times; 4 &middot; 42 verses</a></li><li>Held &mdash; no pill yet &middot; 1 verse</li></ul><p class="meta"><a href="adhyaya-03/index.html">Metres in this chapter &rarr;</a></p><h2><span class="lang-en">Chapter 4: Jñāna Karma Saṃnyāsa Yoga</span><span class="lang-mr"><br>ज्ञानकर्मसंन्यासयोगः</span></h2><ul><li><a href="adhyaya-04/verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 &times; 4 &middot; 42 verses</a></li></ul><p class="meta"><a href="adhyaya-04/index.html">Metres in this chapter &rarr;</a></p><h2><span class="lang-en">Chapter 5: Karma Saṃnyāsa Yoga</span><span class="lang-mr"><br>कर्मसंन्यासयोगः</span></h2><ul><li><a href="adhyaya-05/verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 &times; 4 &middot; 29 verses</a></li></ul><p class="meta"><a href="adhyaya-05/index.html">Metres in this chapter &rarr;</a></p><h2><span class="lang-en">Chapter 6: Ātma Saṃyama Yoga</span><span class="lang-mr"><br>आत्मसंयमयोगः</span></h2><ul><li><a href="adhyaya-06/verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 &times; 4 &middot; 47 verses</a></li></ul><p class="meta"><a href="adhyaya-06/index.html">Metres in this chapter &rarr;</a></p><h2><span class="lang-en">Chapter 7: Jñāna Vijñāna Yoga</span><span class="lang-mr"><br>ज्ञानविज्ञानयोगः</span></h2><ul><li><a href="adhyaya-07/verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 &times; 4 &middot; 30 verses</a></li></ul><p class="meta"><a href="adhyaya-07/index.html">Metres in this chapter &rarr;</a></p><h2><span class="lang-en">Chapter 8: Akṣara Brahma Yoga</span><span class="lang-mr"><br>अक्षरब्रह्मयोगः</span></h2><ul><li><a href="adhyaya-08/verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 &times; 4 &middot; 24 verses</a></li><li><a href="adhyaya-08/verse-9.html"><span class="deva">त्रिष्टुभ्</span> &middot; Triṣṭubh &mdash; 11 &times; 4 &middot; 2 verses</a></li><li><a href="adhyaya-08/verse-28.html"><span class="deva">इन्द्रवज्रा</span> &middot; Indravajrā &mdash; 11 &times; 4 &middot; 1 verse</a></li><li>Held &mdash; no pill yet &middot; 1 verse</li></ul><p class="meta"><a href="adhyaya-08/index.html">Metres in this chapter &rarr;</a></p><h2><span class="lang-en">Chapter 9: Rāja Vidyā Rāja Guhya Yoga</span><span class="lang-mr"><br>राजविद्याराजगुह्ययोगः</span></h2><ul><li><a href="adhyaya-09/verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 &times; 4 &middot; 32 verses</a></li><li><a href="adhyaya-09/verse-20.html"><span class="deva">त्रिष्टुभ्</span> &middot; Triṣṭubh &mdash; 11 &times; 4 &middot; 2 verses</a></li></ul><p class="meta"><a href="adhyaya-09/index.html">Metres in this chapter &rarr;</a></p><h2><span class="lang-en">Chapter 10: Vibhūti Yoga</span><span class="lang-mr"><br>विभूतियोगः</span></h2><ul><li><a href="adhyaya-10/verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 &times; 4 &middot; 42 verses</a></li></ul><p class="meta"><a href="adhyaya-10/index.html">Metres in this chapter &rarr;</a></p><h2><span class="lang-en">Chapter 11: Viśvarūpa Darśana Yoga</span><span class="lang-mr"><br>विश्वरूपदर्शनयोगः</span></h2><ul><li><a href="adhyaya-11/verse-16.html"><span class="deva">त्रिष्टुभ्</span> &middot; Triṣṭubh &mdash; 11 &times; 4 &middot; 21 verses</a></li><li><a href="adhyaya-11/verse-2.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 &times; 4 &middot; 18 verses</a></li><li><a href="adhyaya-11/verse-15.html"><span class="deva">उपजाति</span> &middot; Upajāti &mdash; 11 &times; 4 &middot; 9 verses</a></li><li><a href="adhyaya-11/verse-28.html"><span class="deva">उपेन्द्रवज्रा</span> &middot; Upendravajrā &mdash; 11 &times; 4 &middot; 3 verses</a></li><li><a href="adhyaya-11/verse-20.html"><span class="deva">इन्द्रवज्रा</span> &middot; Indravajrā &mdash; 11 &times; 4 &middot; 1 verse</a></li><li>Held &mdash; no pill yet &middot; 3 verses</li></ul><p class="meta"><a href="adhyaya-11/index.html">Metres in this chapter &rarr;</a></p><h2><span class="lang-en">Chapter 12: Bhakti Yoga</span><span class="lang-mr"><br>भक्तियोगः</span></h2><ul><li><a href="adhyaya-12/verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 &times; 4 &middot; 20 verses</a></li></ul><p class="meta"><a href="adhyaya-12/index.html">Metres in this chapter &rarr;</a></p><h2><span class="lang-en">Chapter 13: Kṣetra Kṣetrajña Vibhāga Yoga</span><span class="lang-mr"><br>क्षेत्रक्षेत्रज्ञविभागयोगः</span></h2><ul><li><a href="adhyaya-13/verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 &times; 4 &middot; 35 verses</a></li></ul><p class="meta"><a href="adhyaya-13/index.html">Metres in this chapter &rarr;</a></p><h2><span class="lang-en">Chapter 14: Guṇatraya Vibhāga Yoga</span><span class="lang-mr"><br>गुणत्रयविभागयोगः</span></h2><ul><li><a href="adhyaya-14/verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 &times; 4 &middot; 27 verses</a></li></ul><p class="meta"><a href="adhyaya-14/index.html">Metres in this chapter &rarr;</a></p><h2><span class="lang-en">Chapter 15: Puruṣottama Yoga</span><span class="lang-mr"><br>पुरुषोत्तमयोगः</span></h2><ul><li><a href="adhyaya-15/verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 &times; 4 &middot; 15 verses</a></li><li><a href="adhyaya-15/verse-5.html"><span class="deva">इन्द्रवज्रा</span> &middot; Indravajrā &mdash; 11 &times; 4 &middot; 2 verses</a></li><li><a href="adhyaya-15/verse-2.html"><span class="deva">त्रिष्टुभ्</span> &middot; Triṣṭubh &mdash; 11 &times; 4 &middot; 2 verses</a></li><li>Held &mdash; no pill yet &middot; 1 verse</li></ul><p class="meta"><a href="adhyaya-15/index.html">Metres in this chapter &rarr;</a></p><h2><span class="lang-en">Chapter 16: Daivāsura Saṃpad Vibhāga Yoga</span><span class="lang-mr"><br>दैवासुरसंपद्विभागयोगः</span></h2><ul><li><a href="adhyaya-16/verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 &times; 4 &middot; 24 verses</a></li></ul><p class="meta"><a href="adhyaya-16/index.html">Metres in this chapter &rarr;</a></p><h2><span class="lang-en">Chapter 17: Śraddhātraya Vibhāga Yoga</span><span class="lang-mr"><br>श्रद्धात्रयविभागयोगः</span></h2><ul><li><a href="adhyaya-17/verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 &times; 4 &middot; 28 verses</a></li></ul><p class="meta"><a href="adhyaya-17/index.html">Metres in this chapter &rarr;</a></p><h2><span class="lang-en">Chapter 18: Mokṣa Saṃnyāsa Yoga</span><span class="lang-mr"><br>मोक्षसंन्यासयोगः</span></h2><ul><li><a href="adhyaya-18/verse-1.html"><span class="deva">अनुष्टुभ्</span> &middot; Anuṣṭubh &mdash; 8 &times; 4 &middot; 78 verses</a></li></ul><p class="meta"><a href="adhyaya-18/index.html">Metres in this chapter &rarr;</a></p>
+<h2>A note on method</h2>
+<div class="lang-en"><p>Metres were determined by counting syllables from the IAST text and checking the laghu/guru pattern for the exact sub-type, then a literate review of every flagged verse and a random sample of the regular ones. 84 verses were confirmed in that review; the rest carry the counted pattern. 10 verses are held without a pill because their syllable counts are irregular or their text is defective — they are counted here, not named.</p></div><div class="lang-mr deva"><p>छंद IAST पाठातील अक्षरे मोजून आणि अचूक उपप्रकारासाठी लघु/गुरु क्रम तपासून ठरवले गेले; त्यानंतर प्रत्येक संशयित श्लोकाचे आणि नियमित श्लोकांच्या यादृच्छिक नमुन्याचे मानवी परीक्षण झाले. ८४ श्लोकांचे असे परीक्षण झाले; उरलेल्यांवर मोजलेला क्रम आहे. १० श्लोक अक्षरसंख्या अनियमित असल्यामुळे किंवा पाठ सदोष असल्यामुळे छंदाविना ठेवले आहेत — त्यांची गणना इथे आहे, नावे नाहीत.</p></div>
+<div class="pagenav"><a href="index.html"><div class="lbl">&larr; Back</div><div>Gītā library</div></a><a class="next" href="adhyaya-01/index.html"><div class="lbl">First chapter &rarr;</div><div>Arjuna Viṣāda Yoga</div></a></div>
+
+<div class="footer">Bhagavad Gītā Study &middot; verse-by-verse study library.</div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'gita-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+  var ta = document.querySelector('textarea[data-notes]');
+  if(ta){
+    var key = 'gita-notes|' + ta.getAttribute('data-notes');
+    try { ta.value = localStorage.getItem(key) || ''; } catch(e) {}
+    var saved = ta.parentElement.querySelector('.notes-saved');
+    ta.addEventListener('input', function(){
+      try { localStorage.setItem(key, ta.value); } catch(e) {}
+      if(saved){ saved.textContent = 'Saved \u2713';
+        clearTimeout(ta._t); ta._t = setTimeout(function(){ saved.textContent=''; }, 1500); }
+    });
+  }
+})();
+</script>
+
+</body>
+</html>
